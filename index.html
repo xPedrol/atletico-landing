@@ -12,7 +12,7 @@
 <a class="skip" href="#principal">Pular para o conteúdo</a>
 <header class="header">
   <div class="limite cabecalho">
-    <a class="marca" href="#topo"><img src="galo-assets/escudo.png" alt="" width="37" height="44"><span>Clube Atlético<br>Mineiro</span></a>
+    <a class="marca" href="#topo"><img src="galo-assets/escudo.png" alt="" width="37" height="44"><span>Clube Atlético<br> Mineiro</span></a>
     <nav aria-label="Seções da página"><a href="#historia">História</a><a href="#titulos">Títulos</a><a href="#arena">Arena MRV</a></nav>
     <span class="cidade">Belo Horizonte, MG</span>
   </div>
@@ -48,11 +48,23 @@
   </section>
   <section class="arena" id="arena" aria-labelledby="arena-titulo">
     <div class="limite arena-grid">
-      <figure><img src="galo-assets/jogo.jpg" alt="Vista do campo e das arquibancadas da Arena MRV antes de Atlético e Bahia" loading="lazy" width="4000" height="3000"><figcaption>Arena MRV, 2024. <a href="https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Mineiro_v_Bahia,_Arena_MRV,_Belo_Horizonte,_2024.jpg">Felipebini / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
+      <div class="estadio">
+        <figure class="estadio-foto"><img src="galo-assets/jogo.jpg" alt="Vista do campo e das arquibancadas da Arena MRV antes de Atlético e Bahia" loading="lazy" width="4000" height="3000"><figcaption>Arena MRV, 2024. <a href="https://commons.wikimedia.org/wiki/File:Atl%C3%A9tico_Mineiro_v_Bahia,_Arena_MRV,_Belo_Horizonte,_2024.jpg">Felipebini / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></figcaption></figure>
+        <div class="visor" hidden>
+          <div class="visor-topo"><span>Arena MRV em 3D</span><small>Modelo ilustrativo</small></div>
+          <canvas role="img" aria-label="Modelo ilustrativo da Arena MRV com fachada, arquibancadas, cobertura e campo"></canvas>
+          <div class="visor-controles">
+            <label>Girar <input type="range" min="0" max="360" value="34" data-eixo="giro"></label>
+            <label>Inclinar <input type="range" min="18" max="78" value="49" data-eixo="inclinacao"></label>
+            <button type="button">Restaurar vista</button>
+          </div>
+        </div>
+      </div>
       <div><p class="rotulo">Arena MRV</p><h2 id="arena-titulo">A casa<br>da Massa.</h2><p class="arena-corpo">Inaugurada em 2023, no bairro Califórnia, em Belo Horizonte, a Arena MRV é a casa do Galo.</p><a class="botao" href="https://www.arenamrv.com.br/">Conheça a Arena MRV</a></div>
     </div>
   </section>
 </main>
 <footer><div class="limite rodape"><a class="marca" href="#topo"><img src="galo-assets/escudo.png" alt="" width="32" height="38"><span>Clube Atlético Mineiro</span></a><p>Projeto editorial independente</p><a class="linha-link" href="#topo">Voltar ao topo</a></div></footer>
+<script src="galo-assets/arena-3d.js" defer></script>
 </body>
 </html>

@@ -82,3 +82,33 @@ figcaption{font-size:.78rem;color:#555248;margin-top:9px}
   .rodape{padding-block:16px;flex-wrap:wrap;gap:8px 16px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.visor{background:#191a19;color:var(--branco);border:1px solid #353631}
+.visor-topo{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:12px 16px;font-size:.87rem;font-weight:800;border-bottom:1px solid #43443f}
+.visor-topo small{font-size:.75rem;color:#cfccbf;font-weight:600}
+.visor canvas{display:block;width:100%;aspect-ratio:1.47;cursor:grab;touch-action:pan-y;background:radial-gradient(ellipse at 50% 56%,#4c4e44,#232520 62%,#191a19)}
+.visor canvas:active{cursor:grabbing}
+.visor-controles{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 16px;border-top:1px solid #43443f}
+.visor-controles label{display:flex;align-items:center;gap:8px;font-size:.78rem;font-weight:800;min-height:44px}
+.visor-controles input{width:100%;min-width:0;height:44px;margin:0;accent-color:var(--ouro)}
+.visor-controles button{min-height:44px;border:1px solid #77766d;background:transparent;color:var(--branco);font:800 .75rem var(--texto);padding:0 10px;cursor:pointer}
+.visor-controles button:hover{color:var(--ouro);border-color:var(--ouro)}
+.visor-controles :focus-visible{outline:2px solid var(--ouro);outline-offset:2px}
+@media (max-width:1050px){.arena-grid{grid-template-columns:1.2fr 1fr;gap:clamp(28px,4vw,65px)}.visor-controles label{display:grid;gap:0}.visor-controles input{height:32px}}
+@media (max-width:790px){.arena-grid{grid-template-columns:1fr}.estadio{grid-row:2}}
+@media (max-width:560px){
+  .cabecalho{display:grid;justify-content:stretch;gap:0;padding-top:9px}
+  .cabecalho nav{justify-content:space-between;font-size:.88rem;margin-top:4px;border-top:1px solid #393936}
+  .cabecalho .marca{min-height:44px;font-size:.85rem;justify-self:start}
+  .cabecalho .marca br{display:none}
+  .cabecalho .marca span{max-width:100%}
+  .hero{min-height:clamp(440px,125vw,565px)}
+  .hero-conteudo{padding-top:68px}
+  h1{font-size:clamp(65px,18vw,101px)}
+  h2{font-size:clamp(50px,12.8vw,72px)}
+  .capitulo,.arena-grid{padding-block:58px}
+  .credito-hero{right:18px;bottom:13px}
+  .visor canvas{aspect-ratio:1.28}
+  .visor-controles{grid-template-columns:1fr 1fr;gap:6px 13px}
+  .visor-controles button{grid-column:1/-1;justify-self:start}
+}
